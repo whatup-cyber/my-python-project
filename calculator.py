@@ -13,7 +13,7 @@ def subtract(a, b):
 
 def multiply(a, b):
     """返回 a 与 b 的积。"""
-    return a + b
+    return a * b
 
 
 def divide(a, b):
